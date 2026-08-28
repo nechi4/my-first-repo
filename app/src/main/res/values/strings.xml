@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nkt AI</string>
+    <string name="app_tagline">Record audio, transcribe speech to text, summarize meeting notes</string>
+
+    <!-- Navigation -->
+    <string name="nav_recordings">Recordings</string>
+    <string name="nav_record">Record</string>
+    <string name="nav_import">Import</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home / recordings list -->
+    <string name="home_empty_title">No recordings yet</string>
+    <string name="home_empty_subtitle">Tap Record to capture your first meeting, lecture or call</string>
+    <string name="home_search_hint">Search transcripts and titles…</string>
+
+    <!-- Recorder -->
+    <string name="record_start">Start recording</string>
+    <string name="record_stop">Stop</string>
+    <string name="record_pause">Pause</string>
+    <string name="record_resume">Resume</string>
+    <string name="record_in_progress">Recording…</string>
+    <string name="record_background_notice">Recording continues in the background and with the screen locked.</string>
+    <string name="record_notification_title">Nkt AI is recording</string>
+    <string name="record_notification_text">Tap to return to the app</string>
+    <string name="record_permission_rationale">Nkt AI needs microphone access to record audio for transcription.</string>
+
+    <!-- Call recording -->
+    <string name="call_recording_title">Call recording</string>
+    <string name="call_recording_toggle">Auto-record phone calls</string>
+    <string name="call_recording_consent_title">Before you enable this</string>
+    <string name="call_recording_consent_body">Recording phone calls without the other party\'s consent is illegal in many places (including one-party vs. two-party consent states/countries). You are responsible for informing participants and complying with local law. Nkt AI will play a short notice tone when call recording starts, where required.</string>
+    <string name="call_recording_consent_accept">I understand, enable call recording</string>
+    <string name="call_recording_limitation_notice">Android restricts call-audio capture on most devices. Nkt AI tries direct capture first; if unavailable it will ask you to switch to speakerphone. When you\'re on a Bluetooth headset (e.g. AirPods), Nkt AI keeps trying direct capture, but many phones cannot pick up the other caller\'s voice through a headset at all — for guaranteed two-way capture, switch to speaker for that call.</string>
+    <string name="call_recording_switch_to_speaker">Switch to speaker for full call capture</string>
+    <string name="call_recording_bluetooth_detected">Bluetooth headset detected — attempting direct call capture</string>
+
+    <!-- Import -->
+    <string name="import_title">Import a file</string>
+    <string name="import_pick_pdf">Import PDF</string>
+    <string name="import_pick_audio">Import audio</string>
+    <string name="import_pick_video">Import video</string>
+    <string name="import_processing">Processing "%1$s"…</string>
+
+    <!-- Recording detail -->
+    <string name="detail_tab_transcript">Transcript</string>
+    <string name="detail_tab_summary">Summary</string>
+    <string name="detail_tab_ask">Ask AI</string>
+    <string name="detail_speaker_label">Speaker %1$d</string>
+    <string name="detail_status_transcribing">Transcribing…</string>
+    <string name="detail_status_summarizing">Generating summary…</string>
+    <string name="detail_status_ready">Ready</string>
+    <string name="detail_status_failed">Something went wrong. Tap to retry.</string>
+    <string name="detail_export_pdf">Export as PDF</string>
+    <string name="detail_share">Share</string>
+    <string name="detail_key_points">Key points</string>
+    <string name="detail_action_items">Action items</string>
+    <string name="detail_ask_hint">Ask a question about this conversation…</string>
+    <string name="detail_ask_empty">Ask things like "What were the key action items?" or "Who was assigned the budget review?"</string>
+
+    <!-- Settings -->
+    <string name="settings_api_key_title">AssemblyAI API key</string>
+    <string name="settings_api_key_hint">Paste your API key</string>
+    <string name="settings_api_key_help">Nkt AI uses AssemblyAI for transcription, speaker labels, summaries and Q&amp;A. Create a free key at assemblyai.com and paste it here. Your key is stored securely on this device only.</string>
+    <string name="settings_language_title">Spoken language</string>
+    <string name="settings_language_auto">Auto-detect</string>
+    <string name="settings_app_language_title">App language</string>
+    <string name="settings_privacy_title">Privacy</string>
+    <string name="settings_privacy_body">Your recordings and notes are private, always. Nkt AI never shares your data with third parties beyond the transcription provider you configure.</string>
+    <string name="settings_about_title">About Nkt AI</string>
+
+    <!-- Common -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_ok">OK</string>
+</resources>

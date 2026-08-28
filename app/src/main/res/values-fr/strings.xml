@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nkt AI</string>
+    <string name="app_tagline">Enregistrez, transcrivez et résumez vos réunions</string>
+
+    <string name="nav_recordings">Enregistrements</string>
+    <string name="nav_record">Enregistrer</string>
+    <string name="nav_import">Importer</string>
+    <string name="nav_settings">Réglages</string>
+
+    <string name="home_empty_title">Aucun enregistrement</string>
+    <string name="home_empty_subtitle">Appuyez sur Enregistrer pour capturer votre première réunion, cours ou appel</string>
+    <string name="home_search_hint">Rechercher dans les transcriptions et titres…</string>
+
+    <string name="record_start">Démarrer l\'enregistrement</string>
+    <string name="record_stop">Arrêter</string>
+    <string name="record_pause">Pause</string>
+    <string name="record_resume">Reprendre</string>
+    <string name="record_in_progress">Enregistrement…</string>
+    <string name="record_background_notice">L\'enregistrement continue en arrière-plan et avec l\'écran verrouillé.</string>
+    <string name="record_notification_title">Nkt AI enregistre</string>
+    <string name="record_notification_text">Touchez pour revenir à l\'application</string>
+    <string name="record_permission_rationale">Nkt AI a besoin du microphone pour enregistrer l\'audio à transcrire.</string>
+
+    <string name="call_recording_title">Enregistrement des appels</string>
+    <string name="call_recording_toggle">Enregistrer automatiquement les appels</string>
+    <string name="call_recording_consent_title">Avant d\'activer cette option</string>
+    <string name="call_recording_consent_body">Enregistrer un appel sans le consentement de l\'autre personne est illégal dans de nombreux pays. Vous êtes responsable d\'informer les participants et de respecter la loi locale. Nkt AI jouera une brève tonalité au début de l\'enregistrement, lorsque cela est requis.</string>
+    <string name="call_recording_consent_accept">J\'ai compris, activer l\'enregistrement des appels</string>
+    <string name="call_recording_limitation_notice">Android limite la capture audio des appels sur la plupart des appareils. Nkt AI essaie d\'abord la capture directe ; sinon, il vous demandera de passer en haut-parleur. Avec un casque Bluetooth (ex. AirPods), Nkt AI continue d\'essayer la capture directe, mais de nombreux téléphones ne peuvent pas du tout capter la voix de votre interlocuteur via un casque — pour une capture garantie des deux voix, passez en haut-parleur pour cet appel.</string>
+    <string name="call_recording_switch_to_speaker">Passer en haut-parleur pour tout capturer</string>
+    <string name="call_recording_bluetooth_detected">Casque Bluetooth détecté — tentative de capture directe</string>
+
+    <string name="import_title">Importer un fichier</string>
+    <string name="import_pick_pdf">Importer un PDF</string>
+    <string name="import_pick_audio">Importer un audio</string>
+    <string name="import_pick_video">Importer une vidéo</string>
+    <string name="import_processing">Traitement de « %1$s »…</string>
+
+    <string name="detail_tab_transcript">Transcription</string>
+    <string name="detail_tab_summary">Résumé</string>
+    <string name="detail_tab_ask">Demander à l\'IA</string>
+    <string name="detail_speaker_label">Intervenant %1$d</string>
+    <string name="detail_status_transcribing">Transcription en cours…</string>
+    <string name="detail_status_summarizing">Génération du résumé…</string>
+    <string name="detail_status_ready">Prêt</string>
+    <string name="detail_status_failed">Une erreur est survenue. Touchez pour réessayer.</string>
+    <string name="detail_export_pdf">Exporter en PDF</string>
+    <string name="detail_share">Partager</string>
+    <string name="detail_key_points">Points clés</string>
+    <string name="detail_action_items">Actions à mener</string>
+    <string name="detail_ask_hint">Posez une question sur cette conversation…</string>
+    <string name="detail_ask_empty">Essayez « Quelles étaient les actions clés ? » ou « Qui s\'occupe du budget ? »</string>
+
+    <string name="settings_api_key_title">Clé API AssemblyAI</string>
+    <string name="settings_api_key_hint">Collez votre clé API</string>
+    <string name="settings_api_key_help">Nkt AI utilise AssemblyAI pour la transcription, les intervenants, les résumés et les questions-réponses. Créez une clé gratuite sur assemblyai.com et collez-la ici. Votre clé reste stockée uniquement sur cet appareil.</string>
+    <string name="settings_language_title">Langue parlée</string>
+    <string name="settings_language_auto">Détection automatique</string>
+    <string name="settings_app_language_title">Langue de l\'application</string>
+    <string name="settings_privacy_title">Confidentialité</string>
+    <string name="settings_privacy_body">Vos enregistrements et notes restent toujours privés. Nkt AI ne les partage jamais avec des tiers, en dehors du fournisseur de transcription que vous configurez.</string>
+    <string name="settings_about_title">À propos de Nkt AI</string>
+
+    <string name="action_cancel">Annuler</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="action_ok">OK</string>
+</resources>

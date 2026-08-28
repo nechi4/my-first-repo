@@ -1,3 +1,25 @@
 *.log
 .DS_Store
 node_modules/
+
+# Android / Gradle
+*.iml
+.gradle/
+/local.properties
+.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+/app/build/
+/app/release/
+/app/debug/
+
+# Keystores / secrets - never commit
+*.jks
+*.keystore
+secrets.properties
+

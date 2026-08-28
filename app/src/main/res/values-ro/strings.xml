@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nkt AI</string>
+    <string name="app_tagline">Înregistrează, transcrie și rezumă întâlnirile tale</string>
+
+    <string name="nav_recordings">Înregistrări</string>
+    <string name="nav_record">Înregistrare</string>
+    <string name="nav_import">Import</string>
+    <string name="nav_settings">Setări</string>
+
+    <string name="home_empty_title">Nicio înregistrare încă</string>
+    <string name="home_empty_subtitle">Atinge Înregistrare pentru a captura prima întâlnire, curs sau apel</string>
+    <string name="home_search_hint">Caută în transcrieri și titluri…</string>
+
+    <string name="record_start">Pornește înregistrarea</string>
+    <string name="record_stop">Oprește</string>
+    <string name="record_pause">Pauză</string>
+    <string name="record_resume">Continuă</string>
+    <string name="record_in_progress">Se înregistrează…</string>
+    <string name="record_background_notice">Înregistrarea continuă în fundal și cu ecranul blocat.</string>
+    <string name="record_notification_title">Nkt AI înregistrează</string>
+    <string name="record_notification_text">Atinge pentru a reveni în aplicație</string>
+    <string name="record_permission_rationale">Nkt AI are nevoie de acces la microfon pentru a înregistra audio ce va fi transcris.</string>
+
+    <string name="call_recording_title">Înregistrare apeluri</string>
+    <string name="call_recording_toggle">Înregistrează automat apelurile telefonice</string>
+    <string name="call_recording_consent_title">Înainte să activezi această opțiune</string>
+    <string name="call_recording_consent_body">Înregistrarea apelurilor fără acordul celeilalte persoane este ilegală în multe țări. Ești responsabil să informezi participanții și să respecți legislația locală. Nkt AI va reda un semnal sonor scurt la începutul înregistrării, acolo unde este necesar.</string>
+    <string name="call_recording_consent_accept">Am înțeles, activează înregistrarea apelurilor</string>
+    <string name="call_recording_limitation_notice">Android limitează captarea audio a apelurilor pe majoritatea telefoanelor. Nkt AI încearcă mai întâi captarea directă; dacă nu e posibilă, îți va cere să treci pe difuzor. Când folosești căști Bluetooth (ex. AirPods), Nkt AI continuă să încerce captarea directă, dar multe telefoane nu pot capta deloc vocea interlocutorului printr-o cască — pentru captarea garantată a ambelor voci, treci pe difuzor pentru acel apel.</string>
+    <string name="call_recording_switch_to_speaker">Treci pe difuzor pentru captare completă</string>
+    <string name="call_recording_bluetooth_detected">Cască Bluetooth detectată — se încearcă captarea directă</string>
+
+    <string name="import_title">Importă un fișier</string>
+    <string name="import_pick_pdf">Importă PDF</string>
+    <string name="import_pick_audio">Importă audio</string>
+    <string name="import_pick_video">Importă video</string>
+    <string name="import_processing">Se procesează „%1$s”…</string>
+
+    <string name="detail_tab_transcript">Transcriere</string>
+    <string name="detail_tab_summary">Rezumat</string>
+    <string name="detail_tab_ask">Întreabă AI</string>
+    <string name="detail_speaker_label">Vorbitor %1$d</string>
+    <string name="detail_status_transcribing">Se transcrie…</string>
+    <string name="detail_status_summarizing">Se generează rezumatul…</string>
+    <string name="detail_status_ready">Gata</string>
+    <string name="detail_status_failed">A apărut o eroare. Atinge pentru a reîncerca.</string>
+    <string name="detail_export_pdf">Exportă ca PDF</string>
+    <string name="detail_share">Distribuie</string>
+    <string name="detail_key_points">Puncte cheie</string>
+    <string name="detail_action_items">Sarcini de urmat</string>
+    <string name="detail_ask_hint">Pune o întrebare despre această conversație…</string>
+    <string name="detail_ask_empty">Încearcă „Care au fost sarcinile principale?” sau „Cine se ocupă de buget?”</string>
+
+    <string name="settings_api_key_title">Cheie API AssemblyAI</string>
+    <string name="settings_api_key_hint">Lipește cheia ta API</string>
+    <string name="settings_api_key_help">Nkt AI folosește AssemblyAI pentru transcriere, etichete de vorbitor, rezumate și întrebări-răspunsuri. Creează o cheie gratuită pe assemblyai.com și lipește-o aici. Cheia ta este stocată doar pe acest dispozitiv.</string>
+    <string name="settings_language_title">Limba vorbită</string>
+    <string name="settings_language_auto">Detectare automată</string>
+    <string name="settings_app_language_title">Limba aplicației</string>
+    <string name="settings_privacy_title">Confidențialitate</string>
+    <string name="settings_privacy_body">Înregistrările și notițele tale rămân mereu private. Nkt AI nu le distribuie niciodată unor terți, în afara furnizorului de transcriere pe care îl configurezi.</string>
+    <string name="settings_about_title">Despre Nkt AI</string>
+
+    <string name="action_cancel">Anulează</string>
+    <string name="action_save">Salvează</string>
+    <string name="action_delete">Șterge</string>
+    <string name="action_retry">Reîncearcă</string>
+    <string name="action_ok">OK</string>
+</resources>
